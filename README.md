@@ -1,16 +1,97 @@
-# React + Vite
+A responsive food delivery web application built using React.js, where customers can browse food items and place orders, and restaurants can manage orders and menu items through a dashboard.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Live Demo
+🔗 Live Website: https://foodiieexpress.netlify.app/
 
-Currently, two official plugins are available:
+📌 Features
+👤 Customer
+- Browse food items
+- Add food to cart with quantity control.
+- View cart total
+- Place order without login
+- Order success confirmation
+- Mobile-friendly UI
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+👨‍🍳 Restaurant (Admin)
+- Secure restaurant login
+- View incoming customer orders
+- Update order status (Pending → Preparing → Completed)
+- Add new food items
+- Edit existing food items
+- Delete food items
+- Menu updates reflect instantly for customers
 
-## React Compiler
+📱 Extra
+- Responsive design (mobile, tablet, desktop)
+- Smooth animations & icons
+- QR code support to open restaurant website
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🛠️ Tech Stack
+- Frontend: React.js
+- State Management: Context API
+- Routing: React Router DOM
+- Styling: Tailwind CSS
+- Animations: Framer Motion
+- Icons: React Icons
+- Deployment: Netlify
+- Version Control: Git & GitH
 
-## Expanding the ESLint configuration
+🧠 Project Architecture
+- src/
+│── components/
+│   ├── Navbar.jsx
+│   ├── FoodCard.jsx
+│
+│── context/
+│   ├── AuthContext.jsx
+│   ├── CartContext.jsx
+│   ├── FoodContext.jsx
+│   ├── OrderContext.jsx
+│
+│── pages/
+│   ├── Home.jsx
+│   ├── Cart.jsx
+│   ├── Orders.jsx
+│   ├── OrderSuccess.jsx
+│
+│── dashboard/
+│   ├── Dashboard.jsx
+│   ├── MenuManager.jsx
+│
+│── App.jsx
+│── main.jsx
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1️⃣ Clone the repository
+git clone https://github.com/your-username/food-delivery-react.git
+
+2️⃣ Navigate to project folder
+cd food-delivery-react
+
+3️⃣ Install dependencies
+npm install
+
+4️⃣ Start development server
+npm run dev
+
+🔐 Authentication Logic
+- Customers do not need login
+- Only restaurants can log in to access dashboard
+- Protected routes prevent unauthorized access
+
+🧪 Future Enhancements
+- Backend integration (Node.js + MongoDB)
+- Payment gateway (Razorpay / Stripe)
+- Multiple restaurants support
+- Food image upload
+- Order notifications
+- User reviews & ratings
+
+📚 What I Learned
+- Building scalable React applications
+- Managing global state using Context API
+- Role-based access control
+- Responsive UI design
+- Real-world project structure
+
+⭐ If you like this project:
+Give it a ⭐ on GitHub — it motivates me to build more!
