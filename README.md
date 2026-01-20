@@ -36,30 +36,33 @@ A responsive food delivery web application built using React.js, where customers
 - Deployment: Netlify
 - Version Control: Git & GitH
 
-🧠 Project Architecture
-- src/
-│── components/
+## 📁 Project Architecture
+
+```bash
+src/
+├── components/
 │   ├── Navbar.jsx
-│   ├── FoodCard.jsx
+│   └── FoodCard.jsx
 │
-│── context/
+├── context/
 │   ├── AuthContext.jsx
 │   ├── CartContext.jsx
 │   ├── FoodContext.jsx
-│   ├── OrderContext.jsx
+│   └── OrderContext.jsx
 │
-│── pages/
+├── pages/
 │   ├── Home.jsx
 │   ├── Cart.jsx
 │   ├── Orders.jsx
-│   ├── OrderSuccess.jsx
+│   └── OrderSuccess.jsx
 │
-│── dashboard/
+├── dashboard/
 │   ├── Dashboard.jsx
-│   ├── MenuManager.jsx
+│   └── MenuManager.jsx
 │
-│── App.jsx
-│── main.jsx
+├── App.jsx
+└── main.jsx
+
 
 1️⃣ Clone the repository
 git clone https://github.com/your-username/food-delivery-react.git
